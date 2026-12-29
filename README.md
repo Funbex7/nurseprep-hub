@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./logo.png" alt="F7 NursePrep Hub logo" width="240">
+</p>
+
 # NursePrep Hub
 
 **A free, open-source study companion for nursing students.**
@@ -92,6 +96,7 @@ Please include reliable educational references for proposed nursing content, use
 - [x] Create the initial open-source project
 - [x] Publish a working study application via GitHub Pages
 - [x] Add subject-based quizzes, mock exams, flashcards and study tracking
+- [x] Create the F7 brand logo
 - [ ] Complete broader desktop and mobile usability testing
 - [ ] Add screenshots and accessibility improvements
 - [ ] Collect genuine learner feedback
