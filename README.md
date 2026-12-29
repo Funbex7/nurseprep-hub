@@ -1,2 +1,119 @@
-# nurseprep-hub
-An open-source educational project designed to help nursing students prepare for exams through interactive quizzes, anatomy flashcards, dosage calculation exercises, clinical scenarios, and personalized study tools.
+# NursePrep Hub
+
+**A free, open-source study companion for nursing students.**
+
+NursePrep Hub brings practice quizzes, active-recall flashcards, medication-math exercises, lab rehearsal checklists, and a personal study planner together in a single browser-based workspace.
+
+[Launch NursePrep Hub](https://funbex7.github.io/nurseprep-hub/) · [Report an issue or suggest a feature](https://github.com/Funbex7/nurseprep-hub/issues/new)
+
+## Why this project exists
+
+As a Practical Nursing student at Mohawk College with a background in Human Nutrition and Dietetics, I wanted a more organized and accessible way to study across nursing subjects. NursePrep Hub was started to help students practise independently, identify learning gaps, and develop consistent study habits without needing a paid subscription.
+
+The project is at an early stage. Its goal is to grow through real student feedback, careful content review, and open-source contributions.
+
+## Features — Version 2.0
+
+| Feature | What's available |
+| --- | --- |
+| Student dashboard | Quiz activity, accuracy and self-marked flashcard progress |
+| Question bank | 56 original practice questions with optional hints, instant feedback and explanations |
+| Mock exams | Shuffled questions, customizable question counts and end-of-session answer review |
+| Flashcards | 28 active-recall cards with topic filters and mastery tracking |
+| Medication math | 10 fictional arithmetic exercises with worked solutions |
+| Practicum and lab | Three general rehearsal checklists |
+| Study planner | Personal tasks, deadlines and completion tracking |
+| Progress | Subject-level accuracy, recent results and JSON export |
+
+### Study subjects
+
+- Anatomy and Physiology
+- Nursing Foundations
+- Therapeutic Communication
+- Professional Practice
+- Health Assessment
+- Pharmacology Basics
+- Practicum and Lab
+
+The subject groupings are general learning categories, not an official college curriculum.
+
+## Getting started
+
+Visit the [live application](https://funbex7.github.io/nurseprep-hub/) in a modern browser on a computer or mobile device. No installation, account or payment is required.
+
+For local use or development:
+
+1. Clone this repository or download it as a ZIP file.
+2. Open `index.html` in a modern browser.
+3. Start a quiz, review flashcards, or create a study checklist.
+
+To clone the project:
+
+```bash
+git clone https://github.com/Funbex7/nurseprep-hub.git
+cd nurseprep-hub
+```
+
+## Technology
+
+- HTML5
+- CSS
+- Vanilla JavaScript
+- Browser localStorage for device-local progress and tasks
+- GitHub Pages for static hosting
+
+There is no backend, account system, build step, external analytics integration, or API key required in the current version.
+
+## Screenshots
+
+The [live application](https://funbex7.github.io/nurseprep-hub/) is available to explore. Screenshots of the dashboard, quizzes, flashcards and mobile layout will be added after visual testing.
+
+## Educational references
+
+Original questions and learning activities are informed by:
+
+- [OpenStax — Anatomy and Physiology 2e](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body)
+- [College of Nurses of Ontario — Code of Conduct](https://cno.org/assets/cno/documents/standard-and-learning/practice-standards/49040_code-of-conduct.pdf)
+- [Open RN — Nursing Skills: Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK596732/)
+
+## Contributing
+
+Feedback and contributions are welcome, especially from nursing learners, educators and web developers.
+
+1. Open a GitHub issue to describe a bug, content correction or feature request.
+2. Fork the repository and create a branch for your proposed change.
+3. Test changes locally on desktop and mobile.
+4. Open a pull request explaining what changed and why.
+
+Please include reliable educational references for proposed nursing content, use original practice questions, and avoid submitting copied exam questions, private course materials, identifying patient information or other confidential data. Clinical education content should receive appropriate review before being relied upon.
+
+## Roadmap
+
+- [x] Create the initial open-source project
+- [x] Publish a working study application via GitHub Pages
+- [x] Add subject-based quizzes, mock exams, flashcards and study tracking
+- [ ] Complete broader desktop and mobile usability testing
+- [ ] Add screenshots and accessibility improvements
+- [ ] Collect genuine learner feedback
+- [ ] Expand the question bank toward 200+ reviewed questions
+- [ ] Improve learning analytics and question review tools
+- [ ] Invite qualified educators to review educational content
+
+These are development goals, not claims about existing users, adoption or completed reviews.
+
+## Privacy and educational limitations
+
+Study progress and tasks are stored locally in the user's browser. Clearing browser storage may remove them. Do not enter personal health information, patient identifiers or confidential clinical information.
+
+NursePrep Hub is an independent educational project. It is not affiliated with Mohawk College or the College of Nurses of Ontario. Materials have not been formally validated by nursing faculty. The app is not a substitute for official course materials, professional clinical guidance, or instructor-supervised competency assessment. Medication-math examples are fictional and must not be used for real patient care.
+
+## License
+
+The project is released under the [MIT License](LICENSE).
+
+## Maintainer
+
+**Oluwafunbi Imafojie** ([@Funbex7](https://github.com/Funbex7))  
+Practical Nursing student and creator of NursePrep Hub, with AI-assisted software development and documentation.
+
+Made for nursing learners, with the goal of making consistent, accessible study easier.
