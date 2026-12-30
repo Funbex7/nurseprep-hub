@@ -5,7 +5,8 @@ Thank you for helping improve this independent, early-stage nursing study projec
 ## Start here
 
 - Try the [live site](https://funbex7.github.io/nurseprep-hub/).
-- Use the [issue templates](https://github.com/Funbex7/nurseprep-hub/issues/new/choose) for feedback, bugs, content concerns and feature requests.
+- Share learning experiences through the [learner feedback form](https://docs.google.com/forms/d/e/1FAIpQLSdbhGv55X2F2gbx09E719nrOhZLXQlHOGsT8MeIjxGPMgZ3QA/viewform).
+- Use the [issue templates](https://github.com/Funbex7/nurseprep-hub/issues/new/choose) for bugs, content concerns and feature requests.
 - Check existing issues before opening a duplicate.
 - Discuss large changes before implementing them.
 

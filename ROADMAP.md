@@ -8,7 +8,8 @@ F7 NursePrep Hub is an independent, early-stage open-source learning resource. T
 - [ ] Publish the update and test its links on the live website.
 - [ ] Invite initial learners to test the site voluntarily.
 - [ ] Triage genuine feedback and prioritize reproducible issues.
-- [ ] Explore a private, voluntary survey that avoids collecting identifying information.
+- [x] Connect the existing voluntary Google Form in the prepared update.
+- [ ] Verify respondent access and privacy settings before sharing the survey.
 
 ## Learning content
 - [ ] Review existing content against reliable references.

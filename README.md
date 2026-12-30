@@ -8,7 +8,7 @@
 
 NursePrep Hub brings practice quizzes, active-recall flashcards, medication-math exercises, lab rehearsal checklists, and a personal study planner together in a single browser-based workspace.
 
-[Launch NursePrep Hub](https://funbex7.github.io/nurseprep-hub/) · [Report an issue or suggest a feature](https://github.com/Funbex7/nurseprep-hub/issues/new/choose) · [Learner feedback](https://github.com/Funbex7/nurseprep-hub/issues/new?template=learner-feedback.md)
+[Launch NursePrep Hub](https://funbex7.github.io/nurseprep-hub/) · [Report an issue or suggest a feature](https://github.com/Funbex7/nurseprep-hub/issues/new/choose) · [Learner feedback](https://docs.google.com/forms/d/e/1FAIpQLSdbhGv55X2F2gbx09E719nrOhZLXQlHOGsT8MeIjxGPMgZ3QA/viewform)
 
 ## Why this project exists
 
@@ -83,15 +83,15 @@ Original questions and learning activities are informed by:
 
 ## Community and feedback
 
-After trying the app, [share learner feedback](https://github.com/Funbex7/nurseprep-hub/issues/new?template=learner-feedback.md), [report a bug](https://github.com/Funbex7/nurseprep-hub/issues/new?template=bug-report.md), [flag a content concern](https://github.com/Funbex7/nurseprep-hub/issues/new?template=content-correction.md), or [suggest a feature](https://github.com/Funbex7/nurseprep-hub/issues/new?template=feature-request.md).
+After trying the app, [share learner feedback](https://docs.google.com/forms/d/e/1FAIpQLSdbhGv55X2F2gbx09E719nrOhZLXQlHOGsT8MeIjxGPMgZ3QA/viewform), [report a bug](https://github.com/Funbex7/nurseprep-hub/issues/new?template=bug-report.md), [flag a content concern](https://github.com/Funbex7/nurseprep-hub/issues/new?template=content-correction.md), or [suggest a feature](https://github.com/Funbex7/nurseprep-hub/issues/new?template=feature-request.md).
 
-GitHub issues are public and generally require a GitHub account. Do not include private information or patient data. Be honest about which features you actually tested. No learner feedback or adoption metrics are claimed until collected.
+Learner feedback is collected through the voluntary Google Form linked above. Bug reports, content concerns and feature requests use public GitHub issues, which generally require a GitHub account. Do not include private information or patient data. Be honest about which features you actually tested. No learner feedback or adoption metrics are claimed until collected.
 
 Read the [contribution guide](CONTRIBUTING.md), [community guidelines](CODE_OF_CONDUCT.md), [roadmap](ROADMAP.md), [changelog](CHANGELOG.md), and [security reporting guidance](SECURITY.md).
 
 ## Privacy and educational limitations
 
-Study progress and tasks are stored locally in the user's browser. Clearing browser storage may remove them. Do not enter personal health information, patient identifiers or confidential clinical information. The community links open GitHub; your local study history is not automatically sent. GitHub handles any feedback you choose to submit under its own privacy practices.
+Study progress and tasks are stored locally in the user's browser. Clearing browser storage may remove them. Do not enter personal health information, patient identifiers or confidential clinical information. The community links open Google Forms or GitHub; your local study history is not automatically sent. Google Form responses are available to the form owner, while GitHub issues are public. Each service has its own privacy practices.
 
 NursePrep Hub is an independent educational project. It is not affiliated with Mohawk College or the College of Nurses of Ontario. Materials have not been formally validated by nursing faculty. The app is not a substitute for official course materials, professional clinical guidance, or instructor-supervised competency assessment. Medication-math examples are fictional and must not be used for real patient care.
 
