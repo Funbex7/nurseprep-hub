@@ -8,7 +8,7 @@
 
 NursePrep Hub brings practice quizzes, active-recall flashcards, medication-math exercises, lab rehearsal checklists, and a personal study planner together in a single browser-based workspace.
 
-[Launch NursePrep Hub](https://funbex7.github.io/nurseprep-hub/) · [Report an issue or suggest a feature](https://github.com/Funbex7/nurseprep-hub/issues/new)
+[Launch NursePrep Hub](https://funbex7.github.io/nurseprep-hub/) · [Report an issue or suggest a feature](https://github.com/Funbex7/nurseprep-hub/issues/new/choose) · [Learner feedback](https://github.com/Funbex7/nurseprep-hub/issues/new?template=learner-feedback.md)
 
 ## Why this project exists
 
@@ -16,7 +16,7 @@ As a Practical Nursing student at Mohawk College with a background in Human Nutr
 
 The project is at an early stage. Its goal is to grow through real student feedback, careful content review, and open-source contributions.
 
-## Features — Version 2.0
+## Features — Version 2.1.0
 
 | Feature | What's available |
 | --- | --- |
@@ -28,6 +28,7 @@ The project is at an early stage. Its goal is to grow through real student feedb
 | Practicum and lab | Three general rehearsal checklists |
 | Study planner | Personal tasks, deadlines and completion tracking |
 | Progress | Subject-level accuracy, recent results and JSON export |
+| Community | Dashboard and navigation feedback links, structured GitHub issue templates and question-specific content reporting |
 
 ### Study subjects
 
@@ -80,35 +81,17 @@ Original questions and learning activities are informed by:
 - [College of Nurses of Ontario — Code of Conduct](https://cno.org/assets/cno/documents/standard-and-learning/practice-standards/49040_code-of-conduct.pdf)
 - [Open RN — Nursing Skills: Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK596732/)
 
-## Contributing
+## Community and feedback
 
-Feedback and contributions are welcome, especially from nursing learners, educators and web developers.
+After trying the app, [share learner feedback](https://github.com/Funbex7/nurseprep-hub/issues/new?template=learner-feedback.md), [report a bug](https://github.com/Funbex7/nurseprep-hub/issues/new?template=bug-report.md), [flag a content concern](https://github.com/Funbex7/nurseprep-hub/issues/new?template=content-correction.md), or [suggest a feature](https://github.com/Funbex7/nurseprep-hub/issues/new?template=feature-request.md).
 
-1. Open a GitHub issue to describe a bug, content correction or feature request.
-2. Fork the repository and create a branch for your proposed change.
-3. Test changes locally on desktop and mobile.
-4. Open a pull request explaining what changed and why.
+GitHub issues are public and generally require a GitHub account. Do not include private information or patient data. Be honest about which features you actually tested. No learner feedback or adoption metrics are claimed until collected.
 
-Please include reliable educational references for proposed nursing content, use original practice questions, and avoid submitting copied exam questions, private course materials, identifying patient information or other confidential data. Clinical education content should receive appropriate review before being relied upon.
-
-## Roadmap
-
-- [x] Create the initial open-source project
-- [x] Publish a working study application via GitHub Pages
-- [x] Add subject-based quizzes, mock exams, flashcards and study tracking
-- [x] Create the F7 brand logo
-- [ ] Complete broader desktop and mobile usability testing
-- [ ] Add screenshots and accessibility improvements
-- [ ] Collect genuine learner feedback
-- [ ] Expand the question bank toward 200+ reviewed questions
-- [ ] Improve learning analytics and question review tools
-- [ ] Invite qualified educators to review educational content
-
-These are development goals, not claims about existing users, adoption or completed reviews.
+Read the [contribution guide](CONTRIBUTING.md), [community guidelines](CODE_OF_CONDUCT.md), [roadmap](ROADMAP.md), [changelog](CHANGELOG.md), and [security reporting guidance](SECURITY.md).
 
 ## Privacy and educational limitations
 
-Study progress and tasks are stored locally in the user's browser. Clearing browser storage may remove them. Do not enter personal health information, patient identifiers or confidential clinical information.
+Study progress and tasks are stored locally in the user's browser. Clearing browser storage may remove them. Do not enter personal health information, patient identifiers or confidential clinical information. The community links open GitHub; your local study history is not automatically sent. GitHub handles any feedback you choose to submit under its own privacy practices.
 
 NursePrep Hub is an independent educational project. It is not affiliated with Mohawk College or the College of Nurses of Ontario. Materials have not been formally validated by nursing faculty. The app is not a substitute for official course materials, professional clinical guidance, or instructor-supervised competency assessment. Medication-math examples are fictional and must not be used for real patient care.
 
