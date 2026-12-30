@@ -16,18 +16,20 @@ As a Practical Nursing student at Mohawk College with a background in Human Nutr
 
 The project is at an early stage. Its goal is to grow through real student feedback, careful content review, and open-source contributions.
 
-## Features — Version 2.1.0
+## Features — Version 2.2.0
 
 | Feature | What's available |
 | --- | --- |
 | Student dashboard | Quiz activity, accuracy and self-marked flashcard progress |
-| Question bank | 56 original practice questions with optional hints, instant feedback and explanations |
+| Question bank | 200 original practice questions with optional hints, instant feedback and explanations |
 | Mock exams | Shuffled questions, customizable question counts and end-of-session answer review |
-| Flashcards | 28 active-recall cards with topic filters and mastery tracking |
-| Medication math | 10 fictional arithmetic exercises with worked solutions |
-| Practicum and lab | Three general rehearsal checklists |
+| Flashcards | 100 active-recall cards with topic filters and mastery tracking |
+| Medication math | 30 fictional arithmetic exercises with worked solutions |
+| Practicum and lab | Ten general rehearsal checklists |
 | Study planner | Personal tasks, deadlines and completion tracking |
 | Progress | Subject-level accuracy, recent results and JSON export |
+| Bookmarks | Save questions in practice or exams, review saved questions and retry missed questions after a session |
+| Display | Light and dark mode with locally saved preferences and improved mobile navigation |
 | Community | Dashboard and navigation feedback links, structured GitHub issue templates and question-specific content reporting |
 
 ### Study subjects
@@ -39,6 +41,9 @@ The project is at an early stage. Its goal is to grow through real student feedb
 - Health Assessment
 - Pharmacology Basics
 - Practicum and Lab
+- Infection Prevention and Patient Safety
+- Nutrition, Fluids & Electrolytes — nursing-focused assessment, intake and output, swallowing, electrolyte fundamentals and patient safety.
+- Mental Health Nursing
 
 The subject groupings are general learning categories, not an official college curriculum.
 
@@ -69,17 +74,38 @@ cd nurseprep-hub
 
 There is no backend, account system, build step, external analytics integration, or API key required in the current version.
 
+## Testing the expanded-learning update
+
+Local simulated JavaScript checks verified item counts and unique IDs, preservation of the original content and saved data structure, theme changes, bookmarks and saved-question practice, missed-question review, 200-question exam completion, and navigation/community links. These checks are not a substitute for browser visual or assistive-technology testing.
+
+Before publishing, check on desktop and mobile:
+- Switch to dark mode and reload; then switch back to light mode.
+- Bookmark a question, open Bookmarks and practise the saved question.
+- Open a mock exam, complete a short session and retry missed questions.
+- Test a flashcard, a math exercise and a lab rehearsal checklist.
+- Verify the community Google Form and all three GitHub templates.
+- Check narrow-screen layouts, readable text, keyboard focus and accessible controls.
+
 ## Screenshots
 
 The [live application](https://funbex7.github.io/nurseprep-hub/) is available to explore. Screenshots of the dashboard, quizzes, flashcards and mobile layout will be added after visual testing.
 
 ## Educational references
 
-Original questions and learning activities are informed by:
+The expanded questions and flashcards are original AI-assisted educational drafts. They are not reviewed by qualified nursing faculty; topic-level resources below support further study, not item-by-item validation. Original questions and learning activities are informed by:
 
 - [OpenStax — Anatomy and Physiology 2e](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body)
 - [College of Nurses of Ontario — Code of Conduct](https://cno.org/assets/cno/documents/standard-and-learning/practice-standards/49040_code-of-conduct.pdf)
 - [Open RN — Nursing Skills: Math Calculations](https://www.ncbi.nlm.nih.gov/books/NBK596732/)
+
+Additional references for the expanded learning bank:
+- [Open RN, Nursing Fundamentals, 2e (2024)](https://www.ncbi.nlm.nih.gov/books/NBK610815/), including nursing process, communication and nutrition.
+- [Open RN, Nursing Fundamentals — Fluids and Electrolytes](https://www.ncbi.nlm.nih.gov/books/NBK610839/) and [Nutrition](https://www.ncbi.nlm.nih.gov/books/NBK610830/).
+- [Open RN, Nursing Skills, 2e (2023)](https://www.ncbi.nlm.nih.gov/books/NBK596735/), including assessment and asepsis.
+- [Open RN, Nursing Pharmacology, 2e (2023)](https://www.ncbi.nlm.nih.gov/books/NBK595000/).
+- [Open RN, Mental Health and Community Concepts, 2e](https://www.ncbi.nlm.nih.gov/books/NBK616993/).
+- [Public Health Agency of Canada — Routine Practices and Additional Precautions](https://www.canada.ca/en/public-health/services/publications/diseases-conditions/routine-practices-precautions-healthcare-associated-infections/part-b.html).
+- The Open RN texts are open educational resources, and the original study items are not copied exam questions. U.S. nursing references are used for general educational concepts; Ontario professional practice is guided by current CNO standards and local policies.
 
 ## Community and feedback
 
@@ -91,7 +117,7 @@ Read the [contribution guide](CONTRIBUTING.md), [community guidelines](CODE_OF_C
 
 ## Privacy and educational limitations
 
-Study progress and tasks are stored locally in the user's browser. Clearing browser storage may remove them. Do not enter personal health information, patient identifiers or confidential clinical information. The community links open Google Forms or GitHub; your local study history is not automatically sent. Google Form responses are available to the form owner, while GitHub issues are public. Each service has its own privacy practices.
+Study progress, tasks, bookmarked question IDs and display preferences are stored locally in the user's browser. The existing storage key and original card indices were preserved to keep progress from earlier versions. Clearing browser storage may remove them. Do not enter personal health information, patient identifiers or confidential clinical information. The community links open Google Forms or GitHub; your local study history is not automatically sent. Google Form responses are available to the form owner, while GitHub issues are public. Each service has its own privacy practices.
 
 NursePrep Hub is an independent educational project. It is not affiliated with Mohawk College or the College of Nurses of Ontario. Materials have not been formally validated by nursing faculty. The app is not a substitute for official course materials, professional clinical guidance, or instructor-supervised competency assessment. Medication-math examples are fictional and must not be used for real patient care.
 

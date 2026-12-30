@@ -14,12 +14,16 @@ F7 NursePrep Hub is an independent, early-stage open-source learning resource. T
 ## Learning content
 - [ ] Review existing content against reliable references.
 - [ ] Invite qualified nursing educators to review content.
-- [ ] Expand toward 200 original, source-supported questions and 100 flashcards.
+- [x] Prepare 200 original practice questions and 100 flashcards with topic-level study resources.
+- [x] Refine the nutrition, fluids and electrolytes module around nursing learning needs.
+- [ ] Independently review the expanded bank for accuracy and difficulty.
 - [ ] Add further-study topics and improve answer explanations.
 
 ## Learning experience
 - [ ] Improve keyboard and mobile usability; document testing.
-- [ ] Explore bookmarks, spaced repetition, dark mode and study goals.
+- [x] Prepare bookmarks, dark mode, retry-missed practice and improved mobile navigation.
+- [ ] Verify updated features and layouts after deployment.
+- [ ] Explore spaced repetition and study goals.
 - [ ] Evaluate installable web app support.
 
 ## Success measures

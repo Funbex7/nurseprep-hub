@@ -2,6 +2,33 @@
 
 Notable changes to F7 NursePrep Hub are recorded here. Release dates should reflect actual publication dates.
 
+## 2.2.0 — Expanded Learning
+
+Prepared for release; see GitHub Releases for the actual publication date.
+
+### Added
+- 144 original AI-assisted practice questions (200 total), plus 72 new flashcards (100 total).
+- 20 additional fictional arithmetic exercises (30 total) and seven additional approved-rubric-based rehearsal prompts (10 checklists total).
+- Three new study categories: infection prevention and patient safety, nutrition, fluids and electrolytes, and mental health nursing.
+- Topic-level reference links in practice feedback and exam review.
+- Bookmarks in quizzes and review screens, a saved-question practice list, and retry missed questions after a session.
+- Dark mode, persistent display preference and improved mobile controls.
+
+### Changed
+- Mock exams now show updated category counts and offer up to 200 questions.
+- Refocused the nutrition module on nursing assessment, intake and output, swallowing concerns, electrolyte fundamentals and patient safety rather than specialist dietetics.
+- Updated documentation and educational-content limitations.
+
+### Preserved
+- All original 56 questions, 28 flashcards, 10 fictional math exercises, three rehearsal checklists, study planner and F7 branding.
+- Google Forms feedback and three GitHub issue templates.
+- Browser storage key, existing task, progress and flashcard IDs.
+
+### Limitations
+- New learning items are original AI-assisted educational drafts, not formal nursing exam items or faculty-validated content.
+- Topic references are general study sources, not individual clinical validation.
+- No medical treatment decisions, clinical guidance, accounts or analytics are added.
+
 ## 2.1.0 — Community Update
 
 Prepared for release; see GitHub Releases for the actual publication date.
