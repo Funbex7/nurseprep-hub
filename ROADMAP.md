@@ -26,5 +26,16 @@ F7 NursePrep Hub is an independent, early-stage open-source learning resource. T
 - [ ] Explore spaced repetition and study goals.
 - [ ] Evaluate installable web app support.
 
+## Clinical Intelligence (2.3.0)
+- [x] Prepare 20 fictional cases, 10 virtual knowledge/rehearsal stations, SBAR and care-plan draft tools.
+- [x] Add terminology review, daily cases and separate local clinical progress.
+- [ ] Verify live desktop and mobile layouts and keyboard controls.
+- [ ] Obtain qualified nursing educator review; track factual corrections.
+- [ ] Gather learner feedback on relevance and accessibility.
+
+## Future learning experience
+- [ ] Explore spaced repetition, adaptive practice and visual anatomy.
+- [ ] Evaluate offline and installable support.
+
 ## Success measures
 Track real submitted feedback, resolved issues, reviewed educational content and tested improvements. Report actual counts and dates, distinguish feedback from verified usage, and do not invent testimonials or user numbers.

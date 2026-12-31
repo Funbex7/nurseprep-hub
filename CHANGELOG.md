@@ -2,6 +2,27 @@
 
 Notable changes to F7 NursePrep Hub are recorded here. Release dates should reflect actual publication dates.
 
+## 2.3.0 — Clinical Intelligence
+
+Prepared for release; use the actual GitHub release date.
+
+### Added
+- Twenty fictional patient scenarios with 40 original reasoning questions and answer feedback.
+- Ten virtual skills knowledge-check stations, five-minute optional rehearsal timer and local self-reflection logs.
+- Guided SBAR practice and care-plan builder with per-case draft saving and text export.
+- Searchable glossary of 50 terms with review tracking.
+- Daily case challenge, separate clinical performance history, and streak calculation.
+- Fictional-only privacy reminder and learning references.
+
+### Preserved
+- Existing 200 questions, 100 flashcards, 30 arithmetic exercises, ten lab checklists, F7 branding, bookmarks, feedback, dark mode and planner.
+- Existing local study data and corrected desktop sidebar behaviour.
+
+### Limitations
+- AI-assisted learning drafts require qualified review; no procedure certification, clinical decision support or real patient records.
+- Clinical draft completion is not a clinical correctness score. The skills examiner does not observe actual technique.
+- Simulated JavaScript regression checks passed; verify live browser layout and controls before announcing publication.
+
 ## 2.2.0 — Expanded Learning
 
 Prepared for release; see GitHub Releases for the actual publication date.

@@ -6,7 +6,7 @@
 
 **A free, open-source study companion for nursing students.**
 
-NursePrep Hub brings practice quizzes, active-recall flashcards, medication-math exercises, lab rehearsal checklists, and a personal study planner together in a single browser-based workspace.
+NursePrep Hub brings practice quizzes, active-recall flashcards, medication-math exercises, lab rehearsal checklists, a personal study planner, and a fictional clinical learning centre together in a single browser-based workspace.
 
 [Launch NursePrep Hub](https://funbex7.github.io/nurseprep-hub/) · [Report an issue or suggest a feature](https://github.com/Funbex7/nurseprep-hub/issues/new/choose) · [Learner feedback](https://docs.google.com/forms/d/e/1FAIpQLSdbhGv55X2F2gbx09E719nrOhZLXQlHOGsT8MeIjxGPMgZ3QA/viewform)
 
@@ -16,7 +16,7 @@ As a Practical Nursing student at Mohawk College with a background in Human Nutr
 
 The project is at an early stage. Its goal is to grow through real student feedback, careful content review, and open-source contributions.
 
-## Features — Version 2.2.0
+## Features — Version 2.3.0 — Clinical Intelligence
 
 | Feature | What's available |
 | --- | --- |
@@ -30,6 +30,13 @@ The project is at an early stage. Its goal is to grow through real student feedb
 | Progress | Subject-level accuracy, recent results and JSON export |
 | Bookmarks | Save questions in practice or exams, review saved questions and retry missed questions after a session |
 | Display | Light and dark mode with locally saved preferences and improved mobile navigation |
+| Clinical cases | 20 fictional cases across varied nursing learning contexts; 40 interactive reasoning questions |
+| Virtual skills examiner | Ten knowledge-check stations, optional five-minute rehearsal timer and self-reflection log; does not observe or certify skills |
+| SBAR practice | Four-section fictional handover drafts and downloadable text exports |
+| Care plan builder | Six guided fields for fictional educational drafts, local saving and export |
+| Terminology | 50 searchable clinical terms with review tracking |
+| Daily challenge | One scored case per local calendar date; cases cycle through the bank |
+| Clinical progress | Separate practice accuracy, reviewed terms, draft and reflection counts, daily completion and streak |
 | Community | Dashboard and navigation feedback links, structured GitHub issue templates and question-specific content reporting |
 
 ### Study subjects
@@ -74,15 +81,16 @@ cd nurseprep-hub
 
 There is no backend, account system, build step, external analytics integration, or API key required in the current version.
 
-## Testing the expanded-learning update
+## Testing the Clinical Intelligence update
 
-Local simulated JavaScript checks verified item counts and unique IDs, preservation of the original content and saved data structure, theme changes, bookmarks and saved-question practice, missed-question review, 200-question exam completion, and navigation/community links. These checks are not a substitute for browser visual or assistive-technology testing.
+Local simulated JavaScript checks verified item counts and unique IDs, preservation of the original content and saved data structure, theme changes, bookmarks and saved-question practice, missed-question review, 200-question exam completion, and navigation/community links. Clinical module checks also verified scoring, saving SBAR and care-plan drafts, recording a skills reflection, terminology review, daily completion, navigation and progress after reload. These checks use a simulated browser environment and do not establish browser layout, clinical validity or accessibility compliance.
 
 Before publishing, check on desktop and mobile:
 - Switch to dark mode and reload; then switch back to light mode.
 - Bookmark a question, open Bookmarks and practise the saved question.
 - Open a mock exam, complete a short session and retry missed questions.
 - Test a flashcard, a math exercise and a lab rehearsal checklist.
+- Complete a clinical case and a skills knowledge check. Save and reopen a fictional SBAR draft and a care plan. Mark a term reviewed. Complete the daily challenge once and verify the result in Clinical progress.
 - Verify the community Google Form and all three GitHub templates.
 - Check narrow-screen layouts, readable text, keyboard focus and accessible controls.
 
@@ -106,6 +114,19 @@ Additional references for the expanded learning bank:
 - [Open RN, Mental Health and Community Concepts, 2e](https://www.ncbi.nlm.nih.gov/books/NBK616993/).
 - [Public Health Agency of Canada — Routine Practices and Additional Precautions](https://www.canada.ca/en/public-health/services/publications/diseases-conditions/routine-practices-precautions-healthcare-associated-infections/part-b.html).
 - The Open RN texts are open educational resources, and the original study items are not copied exam questions. U.S. nursing references are used for general educational concepts; Ontario professional practice is guided by current CNO standards and local policies.
+
+## Clinical Intelligence: educational boundaries
+
+All new cases use invented people and findings. The virtual examiner cannot observe technique, perform clinical assessment or certify competency. SBAR and care plans are learner-written drafts with structural prompts, not automatically validated clinical recommendations. Score calculations are formative only. The app does not provide individualized diagnosis, medication advice or treatment decisions. Use your faculty-approved rubric and qualified supervision.
+
+Clinical activity, rehearsal reflections, reviewed terms and drafts are stored in the same local browser storage record as the original study features. Export progress includes these fields. Clinical progress has a separate reset control. Never enter real patient information or personally identifiable clinical details, even locally. The daily case rotates through the 20-case bank using the device's local date.
+
+General learning references:
+- [Open RN Nursing Fundamentals, 2e](https://www.ncbi.nlm.nih.gov/books/NBK610815/)
+- [AHRQ TeamSTEPPS: SBAR](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html)
+- [College of Nurses of Ontario: Documentation](https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf)
+
+The sources support general educational concepts; this content remains an AI-assisted draft requiring independent qualified review. No clinical validation, official exam endorsement or clinical competency certification is claimed.
 
 ## Community and feedback
 
