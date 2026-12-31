@@ -16,7 +16,7 @@ As a Practical Nursing student at Mohawk College with a background in Human Nutr
 
 The project is at an early stage. Its goal is to grow through real student feedback, careful content review, and open-source contributions.
 
-## Features — Version 2.3.0 — Clinical Intelligence
+## Features — Version 2.4.0 — Immersive Learning
 
 | Feature | What's available |
 | --- | --- |
@@ -37,6 +37,12 @@ The project is at an early stage. Its goal is to grow through real student feedb
 | Terminology | 50 searchable clinical terms with review tracking |
 | Daily challenge | One scored case per local calendar date; cases cycle through the bank |
 | Clinical progress | Separate practice accuracy, reviewed terms, draft and reflection counts, daily completion and streak |
+| Premium workspace | Emerald theme, progress ring, responsive cards and immersive dashboard |
+| Anatomy lab | Twelve selectable two-dimensional atlas views covering eleven body systems, key structures and twelve knowledge checks |
+| Virtual patient monitor and chart | Four fictional charts, static sample observations and laboratory values, background and locally saved practice notes |
+| Focus studio | Optional preferred name, adjustable daily learning target, one exam countdown and adjustable focus/break timer |
+| Spaced repetition | Recall ratings and scheduled review of all 100 existing flashcards; classic cards remain available |
+| Learning journey | XP and levels calculated from recorded study activity, eight achievement criteria and reviewed anatomy/checklist activity |
 | Community | Dashboard and navigation feedback links, structured GitHub issue templates and question-specific content reporting |
 
 ### Study subjects
@@ -81,9 +87,9 @@ cd nurseprep-hub
 
 There is no backend, account system, build step, external analytics integration, or API key required in the current version.
 
-## Testing the Clinical Intelligence update
+## Testing the Immersive Learning update
 
-Local simulated JavaScript checks verified item counts and unique IDs, preservation of the original content and saved data structure, theme changes, bookmarks and saved-question practice, missed-question review, 200-question exam completion, and navigation/community links. Clinical module checks also verified scoring, saving SBAR and care-plan drafts, recording a skills reflection, terminology review, daily completion, navigation and progress after reload. These checks use a simulated browser environment and do not establish browser layout, clinical validity or accessibility compliance.
+Local simulated JavaScript checks verified item counts and unique IDs, preservation of the original content and saved data structure, theme changes, bookmarks and saved-question practice, missed-question review, 200-question exam completion, and navigation/community links. Clinical module checks also verified scoring, saving SBAR and care-plan drafts, recording a skills reflection, terminology review, daily completion, navigation and progress after reload. Immersive tests also verified selectable atlas views, anatomy results, fictional chart note storage, review scheduling, profile and exam-date storage, timer start/pause/completion, XP and reload persistence. These checks use a simulated browser environment and do not establish browser layout, clinical validity or accessibility compliance.
 
 Before publishing, check on desktop and mobile:
 - Switch to dark mode and reload; then switch back to light mode.
@@ -91,6 +97,7 @@ Before publishing, check on desktop and mobile:
 - Open a mock exam, complete a short session and retry missed questions.
 - Test a flashcard, a math exercise and a lab rehearsal checklist.
 - Complete a clinical case and a skills knowledge check. Save and reopen a fictional SBAR draft and a care plan. Mark a term reviewed. Complete the daily challenge once and verify the result in Clinical progress.
+- Explore an atlas view, open the full image, complete a knowledge check and review a fictional patient chart. Test a practice note, review rating, study goal, countdown and focus timer. Verify saved progress across a reload. Confirm readable layouts and scrollable navigation on your phone.
 - Verify the community Google Form and all three GitHub templates.
 - Check narrow-screen layouts, readable text, keyboard focus and accessible controls.
 
@@ -127,6 +134,14 @@ General learning references:
 - [College of Nurses of Ontario: Documentation](https://www.cno.org/Assets/CNO/Documents/Standard-and-Learning/Practice-Standards/41001_documentation.pdf)
 
 The sources support general educational concepts; this content remains an AI-assisted draft requiring independent qualified review. No clinical validation, official exam endorsement or clinical competency certification is claimed.
+
+## Immersive Learning: local activity and image credit
+
+Personal preferences, daily activity, review schedule, anatomy practice, fictional chart notes and timer state are saved on the same device in the existing browser storage record. Daily learning activity starts being counted in v2.4.0, while XP uses previously recorded quiz and clinical progress as well. Completed focus sessions are tracked using the device clock; no background notifications are guaranteed. All progress, including immersive data, is included in the existing JSON export. XP is a motivational study measure, not a grade or clinical competency credential.
+
+The atlas image is bundled locally: [Organ Systems I&II.png](https://commons.wikimedia.org/wiki/File:Organ_Systems_I%26II.png), by RWhitwam, based on Connexions figures, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The 960-pixel preview is shown in individually cropped views using CSS; the image asset is not covered by the repository's MIT license. All other project licensing remains unchanged. Learn from [OpenStax Anatomy and Physiology 2e — organ systems](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body). The atlas is a 2D learning reference, not an interactive 3D anatomical model.
+
+The fictional patient monitor uses static made-up values and a decorative waveform. These are not observations from a patient, real-time measurements, diagnostic interpretation or treatment instructions. All new learning content still requires qualified educator review before being promoted as validated clinical instruction.
 
 ## Community and feedback
 

@@ -2,6 +2,27 @@
 
 Notable changes to F7 NursePrep Hub are recorded here. Release dates should reflect actual publication dates.
 
+## 2.4.0 — Immersive Learning
+
+Prepared for release; use the actual GitHub publication date.
+
+### Added
+- Emerald premium dashboard with a personalized greeting, daily goal ring, exam countdown and immersive shortcuts.
+- Twelve selectable atlas views representing eleven human body systems, 12 new knowledge checks and a locally bundled CC BY-SA anatomy image.
+- Four fictional static patient monitors and charts, sample lab data, history, observation and practice-note tabs.
+- Focus studio with persisted adjustable Pomodoro and break timer, daily goals, preferred name and exam date.
+- Local spaced repetition scheduling on the original 100 flashcards, plus classic flashcards.
+- Learning XP, levels and eight observable achievement criteria.
+- Responsive navigation, compact sidebar and improved light/dark presentation.
+
+### Preserved
+- Existing 200 questions, 100 flashcards, 30 math exercises, 10 lab checklists, 20 clinical cases, skills examiner, SBAR, care plan, glossary, saved drafts, daily clinical challenges, bookmarks, local storage and F7 branding.
+
+### Limitations
+- The atlas is 2D, and patient monitor values are fictional static data. The learning material is not faculty validated or clinical decision support.
+- XP is for motivation, not a grade or evidence of competency.
+- Local JavaScript regression checks passed; verify the actual live layout and controls before public release.
+
 ## 2.3.0 — Clinical Intelligence
 
 Prepared for release; use the actual GitHub release date.

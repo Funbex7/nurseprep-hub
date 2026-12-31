@@ -33,8 +33,14 @@ F7 NursePrep Hub is an independent, early-stage open-source learning resource. T
 - [ ] Obtain qualified nursing educator review; track factual corrections.
 - [ ] Gather learner feedback on relevance and accessibility.
 
+## Immersive Learning (2.4.0)
+- [x] Prepare a premium responsive dashboard and expanded local learning tools.
+- [x] Add interactive 2D atlas, static fictional patient charts, scheduled reviews, focus timer and motivational activity tracking.
+- [ ] Test live mobile and desktop display, keyboard navigation and accessibility.
+- [ ] Invite real learner feedback and qualified educator review.
+
 ## Future learning experience
-- [ ] Explore spaced repetition, adaptive practice and visual anatomy.
+- [ ] Improve the prepared spaced repetition and visual anatomy tools based on learner feedback; explore adaptive practice.
 - [ ] Evaluate offline and installable support.
 
 ## Success measures
