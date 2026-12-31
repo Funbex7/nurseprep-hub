@@ -2,6 +2,26 @@
 
 Notable changes to F7 NursePrep Hub are recorded here. Release dates should reflect actual publication dates.
 
+## 2.6.0 — Learning Studio
+
+Prepared for release; use actual publication date.
+
+- Implemented the selected combined dashboard design: academic editorial cards, emerald branding, midnight mode, accurate local progress metrics, grouped navigation and responsive layout.
+- Added functional resource search and daily practice with one recorded submission per local day.
+- Expanded 2D with 20 schematic plates, three fixed orientations per plate and 116 selectable entries shared with 3D. Added visible landmarks, accessible lists, isolation, zoom, label visibility, identification quizzes and cross-view navigation. Retained original 12 illustrated atlas views and quizzes.
+- Kept the 3D performance patch, previous features, logo and backward-compatible local storage.
+- Added an AI-generated decorative dashboard image; original licensed images retain their credits.
+- Local automated tests do not replace live desktop, mobile, frame-rate and educator review. All anatomy models remain schematic.
+
+## 2.5.2 — Smooth Anatomy
+
+Prepared for release; use actual publication date.
+
+- Introduced a graphics-accelerated 3D rendering pipeline with static cached vertex data and depth testing.
+- Added adaptive detail in the software fallback: lighter geometry during motion, full original detail on release; coalesced pointer and wheel rendering.
+- Preserved all anatomy entries, original features, progress and branding. No new external dependencies.
+- Verified production shader compilation, regression tests, input handling and reduced fallback geometry. Actual browser and device smoothness must be checked after deployment.
+
 ## 2.5.1 — Anatomy Mastery
 
 Prepared for release; use actual publication date.

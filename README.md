@@ -16,14 +16,14 @@ As a Practical Nursing student at Mohawk College with a background in Human Nutr
 
 The project is at an early stage. Its goal is to grow through real student feedback, careful content review, and open-source contributions.
 
-## Features — Version 2.5.1 — Anatomy Mastery
+## Features — Version 2.6.0 — Learning Studio
 
 | Feature | What's available |
 | --- | --- |
-| Student dashboard | Emerald and gold editorial dashboard with rendered 3D anatomy preview, personalized greeting, goals, real seven-day activity and study shortcuts |
+| Student dashboard | Editorial bento layout with emerald branding, midnight theme, resource search, personalized greeting, daily practice, goals, real seven-day activity and study shortcuts |
 | 3D Anatomy Studio | 20 colourful schematic 3D scenes and 116 selectable structure entries, searchable catalog, rotation, zoom, isolation, location/function cards, two recall modes and local mastery tracking |
 | Simulation suite | Four fictional bedside scenarios with patient chart, static monitor, three decisions each and a saved debrief |
-| Interactive anatomy laboratory | Twelve 2D atlas views, selectable approximate landmarks, structure detail panel, zoom and knowledge checks |
+| Interactive anatomy laboratory | 20 schematic fixed-view plates with three orientations each, 116 selectable entries, labels, search, isolation, identification quizzes, shared progress and 12 original reference atlas views |
 | Question bank | 200 original practice questions with optional hints, instant feedback and explanations |
 | Mock exams | Shuffled questions, customizable question counts and end-of-session answer review |
 | Flashcards | 100 active-recall cards with topic filters and mastery tracking |
@@ -199,3 +199,29 @@ Replace the same-named root files and add the two JPEG files. Leave the existing
 - Local JavaScript regression checks, simulated Canvas drawing and input checks passed. Browser layout and actual touch performance still require live deployment testing.
 
 To upgrade, upload the seven root files in the release ZIP to the repository. Keep the existing logo, license and community files in place.
+
+
+## Smooth Anatomy (2.5.2)
+
+- Graphics-accelerated WebGL rendering of the original full-detail mesh where supported, with cached vertex buffers and depth testing. No external dependencies.
+- Canvas fallback with fewer triangles while dragging or scrolling, restored full detail after interaction, coalesced frame updates, refined input sensitivity and pointer-capture handling.
+- All 20 models, 116 selectable structure entries, academic tools, branding and existing local storage are unchanged.
+- Automated interaction and regression checks passed; vertex and fragment shaders compiled and linked in a local OpenGL ES test. Actual browser/device frame rates remain to be verified. The models remain simplified educational geometry.
+
+Upgrade: replace the three same-named root files in the patch ZIP. Keep the existing images, logo, license and other community files.
+
+## Learning Studio (2.6.0)
+
+- New editorial dashboard with emerald, sage and subtle gold accents in light mode, a midnight clinical palette in dark mode, a grouped sidebar, compact responsive navigation, personalized greeting and countdown.
+- Search actual navigation pages, nursing subjects and anatomy structure entries; select a result to open its tool.
+- Daily practice draws a deterministic question from the existing 200-question bank. Responses are logged separately from completed quiz-session accuracy and credited toward the local goal only once per day.
+- Dashboard displays actual stored progress: completed quizzes, questions answered, learned flashcards, simulation attempts, daily goals, study-plan tasks, XP and seven-day activity. No demonstration metrics or simulated learner accounts.
+- Expanded 2D lab provides 20 fixed-view schematic plates, each with front, rear and lateral orientations (60 views); the 116 selectable structure entries are shared with the 3D lab. Tap the plate, use numbered visible landmarks or the accessible list, hide labels, isolate details, zoom, search by system and take identification quizzes.
+- Both labs share learned structures, saved structures, recall activity and the existing local-storage key. Switch directly to the matching model and selected structure. Original 12 reference-atlas views and quizzes remain available via the 2D lab.
+- Preserved the WebGL rendering pipeline and adaptive Canvas fallback from 2.5.2, as well as all earlier study tools, community feedback, images and existing logo.
+- 2D expanded plates are fixed orthographic projections of the same simplified original geometry as the 3D models. Front/rear/side orientations are schematic; close-up cutaway plates are illustrative, not anatomical scans. Some structures are obscured depending on view and can be selected from the list and isolated. Content remains an independent study aid, not clinical guidance or a validated atlas.
+- `dashboard-anatomy.png` is an AI-generated decorative anatomy illustration for the dashboard, not a source of anatomical labels, clinical facts or a validated model. The existing licensed training photographs and reference atlas retain their credits above.
+- Automated regression, state persistence and geometry tests were run locally. Actual browser appearance, live deployment and touch/frame-rate performance still require verification.
+
+### Upgrade from 2.5.1 or 2.5.2
+Upload the eight root files in the release ZIP. Keep your existing `logo.png`, license, community documentation and issue templates in place. The local storage schema is backward-compatible with the earlier progress data on the same browser/device.

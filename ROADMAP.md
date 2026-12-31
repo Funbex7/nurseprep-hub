@@ -67,3 +67,10 @@ Track real submitted feedback, resolved issues, reviewed educational content and
 - [ ] Test deployed desktop and phone layout, graphics performance and accessibility.
 - [ ] Request qualified anatomical and nursing educator review and correct reported inaccuracies.
 - [ ] Evaluate properly licensed detailed anatomy meshes for future releases.
+
+## Learning Studio (2.6.0)
+- [x] Prepare combined editorial dashboard, midnight theme, real progress and resource navigation.
+- [x] Add daily practice and 20 searchable schematic 2D plates with three fixed orientations and shared 3D learning progress.
+- [x] Preserve original 12 atlas views, earlier features and the 3D rendering optimization.
+- [ ] Verify live desktop/mobile appearance, keyboard navigation and device-specific 3D responsiveness.
+- [ ] Seek independent qualified educator review of 2D and 3D anatomy, and collect genuine learner feedback.
