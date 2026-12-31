@@ -2,6 +2,28 @@
 
 Notable changes to F7 NursePrep Hub are recorded here. Release dates should reflect actual publication dates.
 
+## 2.5.1 — Anatomy Mastery
+
+Prepared for release; use actual publication date.
+
+- Expanded seven schematic 3D scenes to 20, with 116 selectable structure entries across body systems.
+- Added body-system filters, searchable anatomy catalog, location and function explanations, nursing-learning connections and links to anatomy study references.
+- Added learned and saved structures, function recall and isolated 3D identification questions, four guided anatomical pathways and local anatomy progress.
+- Added placement study path shortcuts to the existing premium dashboard.
+- Preserved the original local-storage key, question and flashcard IDs, branding and prior study features.
+- Models remain approximate educational geometry rather than anatomically validated medical models. Local automated checks do not replace live browser, mobile and educator review.
+
+## 2.5.0 — Anatomy Studio
+
+Prepared for release; use actual publication date.
+
+- Rebuilt the dashboard around a dark emerald and champagne editorial hero with a colourful rendered 3D anatomy preview, live goal and XP, real study history and a seven-day activity chart.
+- Added seven original interactive schematic 3D anatomy scenes, rotation and tilt, zoom, labelled structure selection, isolation, reset and keyboard controls.
+- Retained all prior 2D atlas, quiz, clinical simulation, local study progress and feedback features.
+- No new external runtime dependency; 3D geometry and renderer are bundled in the existing HTML.
+- Verified data preservation, 3D geometry/projection, controls and simulated Canvas rendering. Browser appearance and device performance remain to be tested after deployment.
+- Models are simplified educational geometry, not clinical-quality or anatomically validated models.
+
 ## 2.4.1 — Visual Experience
 
 Prepared for release; use actual GitHub publication date.

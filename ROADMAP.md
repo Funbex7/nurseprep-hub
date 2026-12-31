@@ -52,3 +52,18 @@ Track real submitted feedback, resolved issues, reviewed educational content and
 - [x] Prepare four guided fictional bedside simulations with recorded debriefs.
 - [ ] Test deployed dashboard, atlas and clinical suite on desktop and mobile.
 - [ ] Explore licensed, anatomically reviewed 3D models and richer branching scenarios.
+
+## Anatomy Studio (2.5.0)
+- [x] Add seven original schematic 3D scenes with rotation, zoom and isolation.
+- [x] Add a distinctive dashboard using actual local progress and a 3D preview.
+- [ ] Test browser rendering and touchscreen performance on deployed site.
+- [ ] Invite nursing educators to review models and content; explore licensed detailed anatomical meshes.
+
+## Anatomy Mastery (2.5.1)
+- [x] Prepare 20 schematic 3D views, 116 selectable anatomy entries and links to study references.
+- [x] Add searchable structure catalog, location, function and nursing-learning details.
+- [x] Prepare identification and function recall, four guided anatomical pathways, local bookmarks and study tracking.
+- [x] Prepare placement study pathway on the dashboard.
+- [ ] Test deployed desktop and phone layout, graphics performance and accessibility.
+- [ ] Request qualified anatomical and nursing educator review and correct reported inaccuracies.
+- [ ] Evaluate properly licensed detailed anatomy meshes for future releases.

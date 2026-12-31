@@ -16,11 +16,12 @@ As a Practical Nursing student at Mohawk College with a background in Human Nutr
 
 The project is at an early stage. Its goal is to grow through real student feedback, careful content review, and open-source contributions.
 
-## Features — Version 2.4.1 — Visual Experience
+## Features — Version 2.5.1 — Anatomy Mastery
 
 | Feature | What's available |
 | --- | --- |
-| Student dashboard | Editorial emerald-and-gold dashboard, photographic learning hero, daily goals, XP, quiz activity, accuracy and flashcard progress |
+| Student dashboard | Emerald and gold editorial dashboard with rendered 3D anatomy preview, personalized greeting, goals, real seven-day activity and study shortcuts |
+| 3D Anatomy Studio | 20 colourful schematic 3D scenes and 116 selectable structure entries, searchable catalog, rotation, zoom, isolation, location/function cards, two recall modes and local mastery tracking |
 | Simulation suite | Four fictional bedside scenarios with patient chart, static monitor, three decisions each and a saved debrief |
 | Interactive anatomy laboratory | Twelve 2D atlas views, selectable approximate landmarks, structure detail panel, zoom and knowledge checks |
 | Question bank | 200 original practice questions with optional hints, instant feedback and explanations |
@@ -182,3 +183,19 @@ The learning dashboard uses the existing F7 logo and two locally bundled trainin
 
 ### Upgrade
 Replace the same-named root files and add the two JPEG files. Leave the existing `logo.png`, MIT license, community files and issue templates in place. No change to the local-storage key or existing question IDs. Local JavaScript regression checks passed; the deployed appearance still needs a desktop/mobile browser check.
+
+## Anatomy Mastery (2.5.1)
+
+- 20 original 3D scenes: organ overview, skeleton, heart and great vessels, lungs and airways, urinary system, brain and spinal cord, digestive organs, cardiac chamber map, airway and alveoli, renal interior, endocrine glands, lymphatic system, skin layers, eye, ear, ovarian reproductive anatomy, testicular reproductive anatomy, muscles, accessory digestive organs and brain lobes.
+- 116 selectable structure entries (including organs, tissues, regions and structures repeated across views). Search by name, location or model; filter by body system; view location, function and nursing-learning relevance with study references.
+- Mark structures learned or save them for review, practise function recall or identification of isolated 3D structures, and view locally stored recall results.
+- Walk through four guided pathways (blood flow, air, urine and digestion). A placement study path on the dashboard links anatomy, lab rehearsal, communication and clinical simulation.
+- Content is independently produced for learning, not an official Semester 2 syllabus, clinical procedure guide or competency assessment.
+- Drag/touch rotation, tilt and zoom buttons, wheel zoom, selectable structures, isolated-structure view, reset and keyboard controls. The model is rendered from procedural 3D triangle geometry using browser Canvas 2D; it is not a set of pre-rendered images. No external model service, WebGL library or account required.
+- Models are deliberately stylized, approximate, colour-coded educational illustrations, not medical-grade anatomy, scan data or a faculty-validated atlas. Some structures and internal detail are omitted, proportions are schematic, and colours are for identification rather than tissue appearance. The existing detailed 2D atlas and quizzes remain available.
+- Anatomical study references: [OpenStax Anatomy and Physiology 2e](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction), [anatomical terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology), [heart](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-introduction), [digestive system](https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system).
+- Dashboard shows real local learning counts, last seven days of recorded daily activity, current goal and upcoming exam countdown. No fabricated activity, enrollment or usage metrics.
+- The existing nurseprep-v2 storage key, question IDs, logo and all study features are retained. Previous progress stays on the same browser and device.
+- Local JavaScript regression checks, simulated Canvas drawing and input checks passed. Browser layout and actual touch performance still require live deployment testing.
+
+To upgrade, upload the seven root files in the release ZIP to the repository. Keep the existing logo, license and community files in place.
