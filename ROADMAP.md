@@ -45,3 +45,10 @@ F7 NursePrep Hub is an independent, early-stage open-source learning resource. T
 
 ## Success measures
 Track real submitted feedback, resolved issues, reviewed educational content and tested improvements. Report actual counts and dates, distinguish feedback from verified usage, and do not invent testimonials or user numbers.
+
+## Visual Experience (2.4.1)
+- [x] Prepare editorial dashboard and local licensed simulation photography.
+- [x] Prepare interactive 2D atlas with zoom, landmarks and details.
+- [x] Prepare four guided fictional bedside simulations with recorded debriefs.
+- [ ] Test deployed dashboard, atlas and clinical suite on desktop and mobile.
+- [ ] Explore licensed, anatomically reviewed 3D models and richer branching scenarios.

@@ -2,6 +2,17 @@
 
 Notable changes to F7 NursePrep Hub are recorded here. Release dates should reflect actual publication dates.
 
+## 2.4.1 — Visual Experience
+
+Prepared for release; use actual GitHub publication date.
+
+- Reworked dashboard with emerald and gold palette, responsive photographic hero, goal strip and visual learning panels.
+- Interactive 2D anatomy atlas: 12 views, selectable landmarks, structure descriptions, zoom and separate knowledge checks.
+- Four guided fictional bedside scenarios: 12 decisions, patient monitor and chart tabs, feedback and saved debrief scores.
+- Preserved all previous content, existing logo, local progress, timers, bookmarks, feedback and dark mode.
+- Added two licensed training photographs, credited in README and interface.
+- Local JavaScript regression and state persistence checks passed. Browser rendering and live deployment remain to be checked. Atlas is not 3D; monitor is not live and scenarios are not clinical competency assessments.
+
 ## 2.4.0 — Immersive Learning
 
 Prepared for release; use the actual GitHub publication date.

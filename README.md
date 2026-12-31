@@ -16,11 +16,13 @@ As a Practical Nursing student at Mohawk College with a background in Human Nutr
 
 The project is at an early stage. Its goal is to grow through real student feedback, careful content review, and open-source contributions.
 
-## Features — Version 2.4.0 — Immersive Learning
+## Features — Version 2.4.1 — Visual Experience
 
 | Feature | What's available |
 | --- | --- |
-| Student dashboard | Quiz activity, accuracy and self-marked flashcard progress |
+| Student dashboard | Editorial emerald-and-gold dashboard, photographic learning hero, daily goals, XP, quiz activity, accuracy and flashcard progress |
+| Simulation suite | Four fictional bedside scenarios with patient chart, static monitor, three decisions each and a saved debrief |
+| Interactive anatomy laboratory | Twelve 2D atlas views, selectable approximate landmarks, structure detail panel, zoom and knowledge checks |
 | Question bank | 200 original practice questions with optional hints, instant feedback and explanations |
 | Mock exams | Shuffled questions, customizable question counts and end-of-session answer review |
 | Flashcards | 100 active-recall cards with topic filters and mastery tracking |
@@ -167,3 +169,16 @@ The project is released under the [MIT License](LICENSE).
 Practical Nursing student and creator of NursePrep Hub, with AI-assisted software development and documentation.
 
 Made for nursing learners, with the goal of making consistent, accessible study easier.
+
+## Visual Experience (2.4.1)
+
+The learning dashboard uses the existing F7 logo and two locally bundled training-lab images. Anatomy is an interactive **2D** atlas with approximate landmarks and zoom; structures not visible at the atlas scale are explained in the detail list. It is not a rotatable 3D model. The simulation suite combines four existing fictional chart records with new multi-step communication, observation and documentation decisions. Results use the same local clinical history and local XP calculation. Values and visual traces are static teaching examples, never diagnostic data. No real patient information should be entered. Content has not been independently validated by nursing faculty.
+
+### Additional image credits
+
+- `learning-room.jpg`: [Germanna's Virtual Hospital student with human simulator](https://commons.wikimedia.org/wiki/File:Germanna%27s_Virtual_Hospital_student_with_human_simulator_(8529864916).jpg), Germanna CC, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Wikimedia 960-pixel preview, displayed using CSS crops and overlays.
+- `clinical-room.jpg`: [SimLabRoom-1.jpg](https://commons.wikimedia.org/wiki/File:SimLabRoom-1.jpg), Monirb, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Wikimedia 960-pixel preview, displayed using CSS crops and overlays. Training mannequins, not real or fictional case patients. The image remains under its original license; no institutional endorsement implied.
+- Atlas attribution and CC BY-SA 4.0 remain as above. Code remains MIT-licensed.
+
+### Upgrade
+Replace the same-named root files and add the two JPEG files. Leave the existing `logo.png`, MIT license, community files and issue templates in place. No change to the local-storage key or existing question IDs. Local JavaScript regression checks passed; the deployed appearance still needs a desktop/mobile browser check.
