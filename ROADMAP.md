@@ -1,3 +1,9 @@
+# Roadmap — Lecture Tutor
+
+Delivered: multi-format attachments, source study guides, document Q&A, optional on-device AI, editable study cards. Next: test with real learners, improve accessibility and source handling, investigate a secure hosted AI service for universal AI support, OCR for image-only lectures.
+
+---
+
 # Roadmap — v2.7.0
 
 ## Delivered in Adaptive Learning

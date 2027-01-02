@@ -1,3 +1,22 @@
+# v2.7.1 — Lecture Tutor
+
+This update replaces the old single-file lecture importer with a dedicated document learning workspace.
+
+- Attach up to six documents at once (15 MB each) using the attachment button or desktop drag-and-drop. Supported: PDF, DOCX, PPTX, XLSX, TXT, MD, CSV, TSV and JSON.
+- Browse the document outline, view an overview of all extracted sections, switch between original text and a source-based guide, and choose beginner or more detailed views.
+- Source-based reading mode selects important excerpts, simplifies selected vocabulary, displays definitions when found in the source or F7 reference library, and provides recall prompts. It does not generate new expert explanations.
+- Ask questions across all attached documents; the local search returns matching excerpts and source locations.
+- Optional device AI (browser LanguageModel Prompt API) provides generated explanations and follow-up responses from selected/retrieved excerpts only on supported device/browser configurations. A local model download may be needed; it is not guaranteed available. No API key, server or cloud AI backend is included. AI answers may be wrong; verify against original materials and instructors.
+- Create editable study cards from one section or the whole extracted lecture; save to an existing or new personal course. Saved decks use the existing local storage structure.
+- Download a source-based study guide as a text file or copy a selected section as a study prompt for a separate AI chat.
+- Documents and tutor conversation stay in browser memory until the page reloads or the workspace is cleared; only explicitly saved study cards persist. No automatic external document upload. Never attach patient/personal information or material you lack permission to use.
+- Extraction is limited to the first 60 PDF pages, 100 numbered PPTX slide files, 20 worksheets and 300 rows per sheet (stored cells only), 220,000 characters and 180 sections per file. Legacy .doc/.ppt need conversion. No OCR or image/diagram interpretation. Word reads main-document text; speaker notes, footnotes and complex layout may not be retained. Select 'Original text' to check extraction.
+- Preserves the v2.7.0 content, F7 branding, 245 questions, 145 flashcards, existing visual labs, clinical tools, bookmarking, mastery levels and browser-local progress.
+
+Testing: simulated browser/VM regression checks and real DOCX/PPTX/XLSX ZIP files tested with an XML DOM adapter, plus PDF.js sample extraction in Node. Device AI integration exercised using a mock; the actual model and live Chrome/iOS layout need testing after deployment.
+
+---
+
 # v2.7.0 — Adaptive Learning Edition
 
 This update responds to early learner feedback. It keeps the existing F7 visual identity, 2D/3D anatomy labs, clinical simulation, study tools and browser storage key.
