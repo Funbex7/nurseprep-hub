@@ -1,3 +1,14 @@
+# v2.8.1 — Public AI Studio (guest beta)
+
+- Replaced private shared-code access with a guest session. Learners click Agree & enable AI, complete a Cloudflare Turnstile verification when required, and can refresh the same tab without re-entering private credentials. Guest tokens last at most two hours and are verified by the Worker; sessions may expire or reset if network changes.
+- New F7 Lecture Tutor workspace, quick teaching prompts, in-conversation file attachment, streamed explanations, source references and whole-lecture queue. All local study features and browser-local progress remain.
+- Public backend setup is required: Workers AI, D1 atomic request reservation, Cloudflare Turnstile and a server-only signing secret. Guest cap 20 requests per network/IP per UTC day, shared cap 60 AI requests per UTC day; provider limits also apply. These are conservative beta limits, not validated capacity guarantees. Shared Wi-Fi users may share their network cap. Longer lectures may need several days. Every attempted inference reserves one request even if it fails.
+- The usage database contains only daily counters represented by hashed network identifiers and request reservation rows. No uploaded text, lecture content or raw network addresses are stored in D1. Guest session tokens are tab-scoped browser storage. Use End AI session on shared devices. The app does not persist documents or AI explanations; export before reload.
+- Document text is sent to Workers AI only after consent. Use authorized, non-sensitive study materials. AI/Turnstile provider privacy terms apply. Educational only; verify explanations. Scanned/image-only pages still require searchable text.
+- Tested locally with mocked Cloudflare model and guest verification; deployment and real mobile/AI testing are required.
+
+---
+
 # v2.8.0 — Cloud Intelligence (private beta)
 
 - Add optional Cloud Tutor backed by a separately deployed Cloudflare Workers AI Worker, with streamed answers and no on-device model download.
