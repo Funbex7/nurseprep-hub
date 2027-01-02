@@ -1,3 +1,11 @@
+# Roadmap — v2.7.0
+
+## Delivered in Adaptive Learning
+
+See the v2.7.0 changelog. Next priorities: learner usability testing, instructor review of learning content, more condition entries, improved slide extraction and accessible visual learning.
+
+---
+
 # Project roadmap
 
 F7 NursePrep Hub is an independent, early-stage open-source learning resource. This roadmap is a set of goals, not a statement that work has been completed or a promise of delivery dates.
