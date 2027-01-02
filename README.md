@@ -1,3 +1,16 @@
+# v2.8.0 — Cloud Intelligence (private beta)
+
+- Add optional Cloud Tutor backed by a separately deployed Cloudflare Workers AI Worker, with streamed answers and no on-device model download.
+- The full lecture view queues every extracted section in order, with per-section progress, pause/retry and export. It stops on quota or service errors instead of silently skipping sections. Explanations are kept in memory until reload.
+- A private beta access code and explicit consent are required. The code is never embedded in the website or saved to local storage. Only the chosen Worker URL persists. A user who reconnects must enter the code again.
+- The browser extracts text locally. Only relevant text excerpts and source labels are sent to the configured Worker during an AI request; no document files are sent. The Worker does not store the document. Never send identifiable patient information, personal data, confidential lecture content or materials you lack permission to process; cloud provider terms apply.
+- PDF extraction: first 200 pages; PPTX: first 200 numbered slide files; Word: main document text; Excel: first 20 worksheets and 300 rows per sheet. Each file is limited to 15 MB, 400,000 extracted characters and 400 sections, up to six attachments. Image-only pages, diagrams, embedded media and scans are not interpreted; use searchable documents. Check original extracted text and warnings.
+- Preserve local study guides, study cards, 245 built-in questions, 145 flashcards, anatomy, clinical simulations, learner feedback, F7 branding and prior progress.
+- The cloud service is not deployed by this static website update. Setup is required separately; free-tier quotas and network/server conditions affect availability, speed and full-lecture completion. No claim of unlimited or clinically validated AI.
+- Testing: syntax, simulated browser and Worker model responses, authorization, CORS, input limits, streamed answers, quota stop/retry, full-document queue and earlier learning-tool regression checks. Real cloud inference and cross-device performance must be tested after deployment.
+
+---
+
 # v2.7.1 — Lecture Tutor
 
 This update replaces the old single-file lecture importer with a dedicated document learning workspace.

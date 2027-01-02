@@ -1,3 +1,9 @@
+# Cloud Intelligence roadmap
+
+Prepared: Cloud Tutor private beta with full-document teaching. Next: deploy and validate live inference, test mobile browsers and long lectures, review AI teaching quality with educators, set up authenticated per-user limits for public use, and investigate OCR.
+
+---
+
 # Roadmap — Lecture Tutor
 
 Delivered: multi-format attachments, source study guides, document Q&A, optional on-device AI, editable study cards. Next: test with real learners, improve accessibility and source handling, investigate a secure hosted AI service for universal AI support, OCR for image-only lectures.
